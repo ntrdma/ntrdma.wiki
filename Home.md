@@ -291,4 +291,9 @@ EOF
 sudo dmesg
 ```
 
+Detailed state of the drivers can also be found in the following directories:
+- /sys/kernel/debug/ntrdma/
+- /sys/kernel/debug/ntc_ntb_msi/
+- /sys/kernel/debug/ntb_hw_intel/
+
 TODO: copy from various emails
